@@ -37,15 +37,9 @@ python invisible_cloak.py
 4. Applies morphological operations to refine the mask
 5. Replaces the masked region with the background frame
 
-## Project Structure
-```
-Invisible cloak project/
-├── invisible_cloak.py
-└── README.md
-```
 
 ## Author
-Python Learning Project
+Prince sah 
 
 ## License
 Open Source
